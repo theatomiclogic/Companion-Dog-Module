@@ -4,6 +4,8 @@ The game module for [Companion Dog - Singleplayer](https://steamcommunity.com/sh
 
 **[Download Companion-Dog-Module.zip](../../releases/latest/download/Companion-Dog-Module.zip)**
 
+By downloading, you agree to the [UVantage Terms of Service](https://uvantage.net/terms).
+
 ## Install
 
 1. Subscribe to the Workshop mod.
