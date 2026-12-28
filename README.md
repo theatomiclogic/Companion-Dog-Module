@@ -17,12 +17,22 @@ By downloading, you agree to the [UVantage Terms of Service](https://uvantage.ne
 
 Hold the leash and left-click for the command wheel. Right-click closes it.
 
-- **Follow**: stays at your side and guards you
+- **Follow**: stays close behind you and guards you
 - **Attack**: goes for any zombie that gets near you
 - **Scout**: hunts zombies within 30 m
 - **Stay**, **Deploy** and **Recall**: wait, bring the dog out, call it back
 
 `/dog` does the same from chat. Settings are in `CompanionDog.configuration.xml` next to the module after your first game.
+
+## Settings
+
+Open `Unturned/Modules/CompanionDog/CompanionDog.configuration.xml` and restart the game after a change.
+
+- `FollowBehindDistance` (2.5): how many metres behind you the dog runs while you move, 1 to 10
+- `FollowStopDistance` (3): how close it comes when you stand still
+- `WalkThroughDog` (true): you walk through your own dog. Set it to `false` to make the dog solid
+
+If you had an older version, the new settings won't be in your file yet. They still work with the values above. To change one, add it inside `<K9Config>`, for example `<FollowBehindDistance>4</FollowBehindDistance>`.
 
 `0Harmony.dll` is [Harmony](https://github.com/pardeike/Harmony) 2.2.2 by Andreas Pardeike, under the MIT License. Its notice is in `THIRD_PARTY_NOTICES.txt`.
 
